@@ -34,9 +34,9 @@ Used for predefined accounts.
 - Admin system
 
 ## Screenshots
-(screenshots/screen1.png)
-(screenshots/Снимок экрана 2026-04-11 190035.png)
-(screenshots/Снимок экрана 2026-04-11 190122.png)
-(screenshots/Снимок экрана 2026-04-11 190221.png)
-(screenshots/Снимок экрана 2026-04-11 190327.png)
-(screenshots/Снимок экрана 2026-04-11 190355.png)
+![](screenshots/screen1.png)
+![](screenshots/screen2.png)
+![](screenshots/screen3.png)
+![](screenshots/screen4.png)
+![](screenshots/screen5.png)
+![](screenshots/screen6.png)
