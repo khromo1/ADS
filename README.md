@@ -39,4 +39,4 @@ Used for predefined accounts.
 ![](screenshots/screen3.png)
 ![](screenshots/screen4.png)
 ![](screenshots/screen5.png)
-(screenshots/Снимок экрана 2026-04-11 190355.png)
+![](screenshots/screen6.png)
